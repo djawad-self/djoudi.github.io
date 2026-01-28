@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>أنا جواد</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: radial-gradient(circle at top, #0d2b4a, #050f1c);
+      color: #e5e5e5;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .main-card {
+      width: 92%;
+      max-width: 1000px;
+      background: linear-gradient(145deg, #0a223a, #0e355a);
+      border-radius: 22px;
+      padding: 45px 35px;
+      box-shadow:
+        0 0 25px rgba(0, 120, 255, 0.35),
+        inset 0 0 20px rgba(0, 140, 255, 0.15);
+      border: 1px solid rgba(120, 180, 255, 0.25);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 44px;
+      margin: 0;
+      color: #ffffff;
+      text-shadow:
+        0 0 10px #1da1ff,
+        0 0 25px #1da1ff,
+        0 0 50px #1da1ff;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 20px;
+      color: #b9d7ff;
+      margin: 12px 0 35px;
+      letter-spacing: 1px;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow:
+          0 0 10px #1da1ff,
+          0 0 25px #1da1ff,
+          0 0 50px #1da1ff;
+      }
+      to {
+        text-shadow:
+          0 0 20px #4fc3ff,
+          0 0 40px #4fc3ff,
+          0 0 90px #4fc3ff;
+      }
+    }
+
+    .about {
+      text-align: center;
+      line-height: 2;
+      font-size: 16px;
+      color: #dce9f7;
+      margin-bottom: 40px;
+    }
+
+    .section-title {
+      text-align: right;
+      font-size: 22px;
+      margin-bottom: 6px;
+      color: #ffffff;
+      text-shadow: 0 0 10px rgba(0,150,255,0.7);
+    }
+
+    .section-subtitle {
+      font-size: 14px;
+      color: #9fc7ff;
+      margin-bottom: 18px;
+    }
+
+    .skills-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 35px;
+    }
+
+    .skill-pill {
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #0f3a63, #0b2847);
+      border: 1px solid rgba(80,160,255,0.4);
+      color: #e6f2ff;
+      font-size: 14px;
+      box-shadow: 0 0 12px rgba(0,140,255,0.35);
+      transition: 0.3s ease;
+    }
+
+    .skill-pill:hover {
+      transform: translateY(-4px) scale(1.03);
+      box-shadow: 0 0 22px rgba(0,180,255,0.7);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(10, 30, 55, 0.65);
+      border-radius: 18px;
+      padding: 22px 20px;
+      box-shadow:
+        0 0 15px rgba(0, 140, 255, 0.35),
+        inset 0 0 15px rgba(0, 140, 255, 0.15);
+      border: 1px solid rgba(120, 180, 255, 0.25);
+      transition: 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow:
+        0 0 25px rgba(0, 170, 255, 0.7),
+        inset 0 0 25px rgba(0, 170, 255, 0.35);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      color: #ffffff;
+      text-shadow: 0 0 10px rgba(0,150,255,0.7);
+      border-bottom: 2px solid rgba(0,150,255,0.4);
+      padding-bottom: 6px;
+      font-size: 18px;
+    }
+
+    .card span {
+      display: block;
+      margin-bottom: 10px;
+      color: #dce9f7;
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 35px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(120, 180, 255, 0.25);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: #9fc7ff;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    footer strong {
+      color: #ffffff;
+    }
+
+    @media (max-width: 700px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      footer {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="main-card">
+    <h1>أنا جواد</h1>
+    <h2>Developer & Designer</h2>
+
+    <p class="about">
+      اسمي جواد، عمري 16 سنة من الجزائر، مبرمج ومصمم شغوف بعالم البرمجة والإبداع الرقمي،
+      أعمل على تحويل الأفكار إلى تجارب احترافية تجمع بين الجمال والأداء.
+      أحب أطور مهاراتي باستمرار وأشتغل على مشاريع قوية تخليني دايمًا خطوة قدّام،
+      وبإذن الله القادم أجمل 💙
+    </p>
+
+    <div>
+      <div class="section-title">المهارات</div>
+      <div class="section-subtitle">المهارات البرمجية: HTML, CSS, Lua "Mta"</div>
+
+      <div class="skills-row">
+        <div class="skill-pill">JavaScript</div>
+        <div class="skill-pill">HTML</div>
+        <div class="skill-pill">CSS</div>
+        <div class="skill-pill">Lua</div>
+        <div class="skill-pill">MTA Scripter</div>
+        <div class="skill-pill">Tester Graphic Designer</div>
+        <div class="skill-pill">Skin Designer in Mta</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>التواصل</h3>
+        <span>💬 ديسكورد: ham.ham7</span>
+        <span>📷 إنستغرام: x.Djawad.x</span>
+      </div>
+
+      <div class="card">
+        <h3>معلومات</h3>
+        <span>🎮 الاهتمامات: MTA • GTA • Red Dead Redemption</span>
+        <span>📍 البلد: الجزائر</span>
+        <span>🎯 الطموح: الاحتراف في البرمجة والتصميم</span>
+      </div>
+    </div>
+
+    <footer>
+      <div><strong>Djawad 2026 ©</strong> — Programmer & Designer</div>
+      <div>dev by Djawad</div>
+    </footer>
+  </div>
+
+</body>
+</html>
